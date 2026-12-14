@@ -90,6 +90,9 @@ or uninstall 95Launcher.
 On some devices (e.g. Xiaomi, Samsung) you may also need to allow autostart
 and turn off battery optimization for 95Launcher.
 
+**Warnings or blocked installation?** (Play Protect, Samsung Auto Blocker,
+"unverified developer") → see [INSTALL.md](INSTALL.md).
+
 ---
 
 1. `95Launcher.apk` aus dem [neuesten Release](../../releases/latest) herunterladen.
@@ -103,6 +106,9 @@ Zurück zum alten Launcher: ihn unter *Standard-Apps → Startbildschirm* wieder
 auswählen oder 95Launcher deinstallieren.
 Auf manchen Geräten (z. B. Xiaomi, Samsung) muss für 95Launcher zusätzlich
 Autostart erlaubt und die Akku-Optimierung abgeschaltet werden.
+
+**Warnungen oder blockierte Installation?** (Play Protect, Samsung
+Automatische Sperre, „nicht verifizierter Entwickler“) → siehe [INSTALL.md](INSTALL.md).
 
 ### Verify the download / Download prüfen (optional)
 
