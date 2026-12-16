@@ -73,7 +73,36 @@ dass ein Launcher die Liste der installierten Apps, Dateizugriff und einen
 
 ---
 
-## 3. Samsung: Auto Blocker / Automatische Sperre
+## 3. Check the APK yourself / APK selbst prüfen
+
+You can check the APK **before** installing it:
+
+- **VirusTotal** checks a file with about 70 virus scanners at once:
+  [report for 95Launcher v1.1](https://www.virustotal.com/gui/file/df09dc45e518e335320a60cad59d29966738f9d11459c265b838273ead8d319b).
+  You can also upload the APK yourself at [virustotal.com](https://www.virustotal.com).
+- **SHA256SUMS** in each release shows whether your download is exactly the
+  published file (see README → "Verify the download").
+
+No scanner can give a 100 % guarantee. Some scanners may show a generic hint
+because the app is a debug build or uses sensitive permissions.
+
+---
+
+Du kannst die APK **vor** der Installation prüfen:
+
+- **VirusTotal** prüft eine Datei mit rund 70 Virenscannern gleichzeitig:
+  [Bericht für 95Launcher v1.1](https://www.virustotal.com/gui/file/df09dc45e518e335320a60cad59d29966738f9d11459c265b838273ead8d319b).
+  Du kannst die APK auch selbst auf [virustotal.com](https://www.virustotal.com) hochladen.
+- **SHA256SUMS** in jedem Release zeigt, ob dein Download genau die
+  veröffentlichte Datei ist (siehe README → „Download prüfen“).
+
+Kein Scanner kann 100 % garantieren. Manche Scanner zeigen eventuell einen
+allgemeinen Hinweis, weil die App ein Debug-Build ist oder sensible
+Berechtigungen nutzt.
+
+---
+
+## 4. Samsung: Auto Blocker / Automatische Sperre
 
 On Samsung devices (One UI 6.1.1 and newer), **Auto Blocker** is often turned on
 from the start. It blocks every app that does not come from Google Play or the
@@ -98,7 +127,7 @@ Danach kannst du sie wieder einschalten. Hinweis: Solange sie an ist, lässt sic
 
 ---
 
-## 4. "Unverified developer" / „Nicht verifizierter Entwickler“
+## 5. "Unverified developer" / „Nicht verifizierter Entwickler“
 
 Google is introducing developer verification for apps installed outside Google
 Play. Since 30 September 2026 it applies in Brazil, Indonesia, Singapore and
@@ -147,7 +176,7 @@ adb install 95Launcher.apk
 
 ---
 
-## 5. Xiaomi and others: keep it running / Xiaomi u. a.: am Laufen halten
+## 6. Xiaomi and others: keep it running / Xiaomi u. a.: am Laufen halten
 
 Some manufacturers (e.g. Xiaomi, Samsung) stop apps in the background. If
 95Launcher restarts or loses its place, allow **Autostart** for it and set its
@@ -159,7 +188,7 @@ Akku-Nutzung auf **Keine Einschränkungen** stellen.
 
 ---
 
-## 6. Going back / Zurück zum alten Launcher
+## 7. Going back / Zurück zum alten Launcher
 
 *Settings → Apps → Default apps → Home app* → choose your old launcher,
 or uninstall 95Launcher.
