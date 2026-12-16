@@ -39,6 +39,17 @@ Google — not because something harmful was found.
 - Tap **More details** (or the small arrow) → **Install anyway**.
 - If asked to send the app for scanning, you can choose either option.
 
+**No "Install anyway" button?** Play Protect sometimes says the app can access
+sensitive data and offers no way to continue. This is because a launcher needs
+the list of installed apps, file access and an (optional) accessibility service.
+In that case:
+
+1. Open the **Play Store** → tap your profile picture → **Play Protect** →
+   gear icon (top right).
+2. Turn off **Scan apps with Play Protect**.
+3. Install 95Launcher.
+4. Afterwards, turn Play Protect back on or leave it off — that is your choice.
+
 ---
 
 Play Protect meldet eventuell, die App sei unbekannt oder unsicher, oder bietet
@@ -47,6 +58,18 @@ Google registriert ist — nicht, weil etwas Schädliches gefunden wurde.
 
 - **Weitere Details** (oder den kleinen Pfeil) tippen → **Trotzdem installieren**.
 - Wird gefragt, ob die App zur Prüfung gesendet werden soll, kannst du beides wählen.
+
+**Kein „Trotzdem installieren“?** Play Protect meldet manchmal, die App könne
+auf sensible Daten zugreifen, und bietet keinen Weg weiter. Das liegt daran,
+dass ein Launcher die Liste der installierten Apps, Dateizugriff und einen
+(optionalen) Bedienungshilfe-Dienst braucht. Dann:
+
+1. **Play Store** öffnen → auf dein Profilbild tippen → **Play Protect** →
+   Zahnrad (oben rechts).
+2. **Apps mit Play Protect scannen** ausschalten.
+3. 95Launcher installieren.
+4. Danach Play Protect wieder einschalten oder ausgeschaltet lassen — das
+   entscheidest du.
 
 ---
 
